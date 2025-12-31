@@ -2,6 +2,11 @@
 
 A comprehensive Human Resource Management System featuring role-based multi-panel access for administrators, HR managers, and employees. The system streamlines employee management, attendance tracking, leave requests, payroll processing, and performance reviews. Implemented automated payroll generation with queue-based processing, real-time attendance check-in/out system, and dynamic settings management. The application features three separate authenticated panels with granular permission control using **Filament Shield**, ensuring secure data access based on user roles.
 
+<img width="949" height="462" alt="dashboard-admin-id" src="https://github.com/user-attachments/assets/71f41502-c5e1-41cf-8fb9-59f7c936a231" />
+<img width="951" height="477" alt="dashboard-admin-eng" src="https://github.com/user-attachments/assets/d361562f-bae9-43f5-a3f1-e3c03b006b04" />
+<img width="1920" height="893" alt="dashboard-hr" src="https://github.com/user-attachments/assets/74602294-acdc-4f7f-bad2-f902932f7ffd" />
+<img width="1905" height="889" alt="dashboard-employee" src="https://github.com/user-attachments/assets/64b08757-b1cd-41ee-b676-a8a46f738005" />
+
 ---
 
 ## **Key Features Delivered**
